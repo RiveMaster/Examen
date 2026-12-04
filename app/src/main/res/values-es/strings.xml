@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Examen</string>
+    <string name="hello">Hola</string>
+    <string name="local">Local</string>
+    <string name="marcador_f_tbol">Marcador Fútbol</string>
+    <string name="visitante">Visitante</string>
+    <string name="reiniciar">Reiniciar</string>
+    <string name="gol">¡Gol!</string>
+</resources>

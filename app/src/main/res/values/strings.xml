@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Exam</string>
+    <string name="hello">Hello %1$s!</string>
+    <string name="local">Home</string>
+    <string name="marcador_f_tbol">Football Scorer</string>
+    <string name="visitante">Visitor</string>
+    <string name="reiniciar">Reset</string>
+    <string name="gol">¡Goal!</string>
+</resources>
